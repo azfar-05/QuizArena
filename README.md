@@ -55,8 +55,24 @@ QuizArena/
     ```
 > players.txt and scores.txt are automatically created when the app is used.
 
+
 ## 📸 Screenshots
-Add screenshots of the UI here (Dashboard, Quiz screen, Scores screen).
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Categories
+![Categories](screenshots/categories.png)
+
+### Difficulty
+![Difficulty](screenshots/difficulty.png)
+
+### Questions
+![Questions](screenshots/questions.png)
+
+### Scores
+![Scores](screenshots/scores.png)
+
 
 ## 🚀 Future Improvements
 - Export scores to CSV
