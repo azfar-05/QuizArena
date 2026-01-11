@@ -1,0 +1,50 @@
+What has keys but can’t open locks?|Piano|Map|Dictionary|Wallet|A|E
+What has a face and two hands but no arms or legs?|Clock|Robot|Doll|Mask|A|E
+What gets wetter as it dries?|Towel|Rain|Sponge|Water|A|E
+What has a neck but no head?|Bottle|Shirt|River|Bag|A|E
+What can you break, even if you never touch it?|Glass|Promise|Heart|Silence|B|E
+What has many teeth but cannot bite?|Comb|Saw|Gear|Key|A|E
+What comes down but never goes up?|Rain|Temperature|Age|Smoke|A|E
+What has a head and a tail but no body?|Coin|Snake|Comet|Lizard|A|E
+What has one eye but cannot see?|Needle|Storm|Potato|Camera|A|E
+What has a ring but no finger?|Bell|Phone|Tree|Keychain|B|E
+What has cities but no houses?|Map|Game|Puzzle|Island|A|E
+What kind of room has no doors or windows?|Bathroom|Mushroom|Ballroom|Storeroom|B|E
+What has hands but cannot clap?|Clock|Robot|Monkey|Statue|A|E
+What can fill a room but takes no space?|Light|Sound|Fog|Smell|A|E
+What has a bed but never sleeps?|River|Dog|Human|Cloud|A|E
+What has words but never speaks?|Book|Letter|Email|Newspaper|A|E
+
+I speak without a mouth and hear without ears. What am I?|Echo|Wind|Shadow|Thought|A|M
+I have branches, but no fruit, trunk, or leaves.|Library|Tree|Bank|School|C|M
+The more you take, the more you leave behind.|Footsteps|Memories|Shadows|Ideas|A|M
+What can travel around the world while staying in a corner?|Stamp|Light|Time|Shadow|A|M
+What gets bigger the more you take away?|Hole|Shadow|Mountain|Balloon|A|M
+What belongs to you but is used more by others?|Money|Name|Voice|Clothes|B|M
+What has wheels and flies but is not an aircraft?|Garbage truck|Rocket|Helicopter|Drone|A|M
+What runs but never walks?|Water|Robot|Dog|Train|A|M
+What can be cracked, made, told, and played?|Code|Joke|Egg|Record|B|M
+What can fly without wings?|Time|Air|Cloud|Bird|A|M
+What has a heart that doesn’t beat?|Stone|Artichoke|Robot|Clock|B|M
+What can you keep after giving it to someone?|Money|Your word|Love|Gift|B|M
+What comes once in a minute, twice in a moment, but never in a thousand years?|M|Time|Life|Space|A|M
+What can you hold without touching it?|Breath|Water|Shadow|Light|A|M
+What has no life but can die?|Battery|Plant|Star|Time|A|M
+What gets sharper the more you use it?|Knife|Mind|Pencil|Memory|B|M
+
+What has an end but no beginning?|Stick|Circle|Rope|Ring|A|H
+What gets lighter the more you take out?|Bucket|Balloon|Bag|Box|C|H
+What starts with T, ends with T, and has T inside it?|Teapot|Tent|Toilet|Ticket|A|H
+What has a bottom at the top?|Leg|Hat|Mountain|Stairs|B|H
+What has four legs in the morning, two at noon, and three at night?|Human|Dog|Sphinx|Time|A|H
+What building has the most stories?|Library|Mall|Museum|Hospital|A|H
+What has ears but cannot hear?|Cornfield|Statue|Car|Wall|A|H
+What can run but has no legs?|River|Computer|Clock|Fire|A|H
+What invention lets you look right through a wall?|Door|Glass|Mirror|Window|D|H
+What has a spine but no bones?|Book|Snake|Plant|Wire|A|H
+What has a shell but is not a turtle?|Egg|Snail|Pistachio|Clam|A|H
+What gets longer when pulled but snaps if stretched too far?|Rubber band|String|Hair|Thread|A|H
+What has a lock but no key?|River|Hair|Phone|Safe|B|H
+What has a foot but no legs?|Snail|Bed|Mountain|Shadow|B|H
+What has a tail but no body?|Coin|Snake|Hair|Kite|A|H
+What has legs but cannot walk?|Chair|Table|Bed|All of these|D|H

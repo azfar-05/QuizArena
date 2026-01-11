@@ -1,0 +1,50 @@
+Which company created Java?|Google|Sun Microsystems|Microsoft|IBM|B|E
+USB stands for?|Universal System Bus|United Serial Byte|Universal Serial Bus|Unique Service Bridge|C|E
+Which is not an OS?|Windows|Linux|Android|Chrome Browser|D|E
+What does CPU stand for?|Core Processing Unit|Central Processing Unit|Control Program Unit|Computer Power Unit|B|E
+Git was created by?|Steve Jobs|Linus Torvalds|Bill Gates|Dennis Ritchie|B|E
+Which is a markup language?|Python|HTML|Java|C++|B|E
+5G stands for?|5th Generation|5th Gigabyte|Fast Network|Global Gateway|A|E
+Which company owns Android?|Google|Apple|Samsung|Nokia|A|E
+RAM is?|Permanent memory|Temporary memory|Read-only memory|Secondary storage|B|E
+What does GPU stand for?|General Processing Unit|Graphics Processing Unit|Graphical Program Utility|Gaming Power Unit|B|E
+Which protocol is used for web browsing?|FTP|SMTP|HTTP|SSH|C|E
+Which company makes the iPhone?|Samsung|Nokia|Apple|Sony|C|E
+Which of these is an output device?|Mouse|Keyboard|Monitor|Scanner|C|E
+Which company created Windows?|Apple|Microsoft|IBM|Dell|B|E
+Which unit measures clock speed?|Mbps|GHz|RPM|Cores|B|E
+What does URL stand for?|Uniform Resource Locator|Universal Routing Link|User Random Link|Unified Request Layout|A|E
+
+First computer virus was called?|Creeper|ILOVEYOU|Trojan|WormX|A|M
+Which device stores BIOS?|RAM|SSD|ROM|GPU|C|M
+Which programming language is used for Android apps?|Swift|Kotlin|Ruby|Go|B|M
+Which of these is a NoSQL database?|MySQL|MongoDB|PostgreSQL|Oracle|B|M
+Bluetooth uses what frequency?|2.4 GHz|3.2 GHz|5 GHz|900 MHz|A|M
+Which memory is fastest?|SSD|HDD|Cache|RAM|C|M
+Which device converts digital signals to analog?|Router|Modem|Switch|Repeater|B|M
+What does BIOS stand for?|Basic Input Output System|Binary Operating Setup|Base Integrated OS|Boot Information System|A|M
+Which company created the C language?|Microsoft|Bell Labs|Sun Microsystems|IBM|B|M
+Which storage is non-volatile?|RAM|Cache|ROM|Registers|C|M
+Which protocol is secure?|HTTP|FTP|SSH|Telnet|C|M
+Which device boosts network signal?|Hub|Repeater|Router|Switch|B|M
+Which unit stores IP addresses?|Router|Switch|CPU|RAM|A|M
+Which port is used for FTP?|20/21|22|25|110|A|M
+Which file system is used by Windows?|ext4|HFS+|NTFS|APFS|C|M
+Which symbol denotes comments in Java?|//|##|--|@@|A|M
+
+What is the binary value of 5?|1010|0101|1111|1000|B|H
+Which cloud service is by Amazon?|Azure|AWS|GCP|IBM Cloud|B|H
+Which port does HTTPS use?|21|22|443|80|C|H
+What is phishing?|Battery damage|Online scam|Hardware failure|WiFi hacking|B|H
+Which search engine is owned by Microsoft?|Yahoo|Bing|Google|DuckDuckGo|B|H
+Which part performs arithmetic operations?|ALU|Control Unit|GPU|SSD|A|H
+Which device connects networks together?|Hub|Switch|Router|Repeater|C|H
+Which storage device has no moving parts?|HDD|SSD|DVD|Tape|B|H
+Which protocol is used for secure file transfer?|FTP|HTTP|SFTP|SMTP|C|H
+Which layer handles encryption in OSI model?|Application|Presentation|Session|Transport|B|H
+Which number system uses base 16?|Binary|Decimal|Octal|Hexadecimal|D|H
+Which company created Python?|James Gosling|Guido van Rossum|Dennis Ritchie|Bjarne Stroustrup|B|H
+Which memory is volatile?|ROM|HDD|SSD|RAM|D|H
+Which device forwards data based on MAC address?|Router|Switch|Modem|Repeater|B|H
+Which operating system kernel is used by Android?|Linux|Unix|Windows NT|Darwin|A|H
+What does AI stand for?|Actual Intelligence|Artificial Intelligence|Auto Input|Advanced Internet|B|H

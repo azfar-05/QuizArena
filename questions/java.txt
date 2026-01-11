@@ -1,0 +1,50 @@
+Which keyword is used to inherit a class in Java?|extend|extends|inherit|super|B|E
+Which of these is not a Java access modifier?|public|private|friendly|protected|C|E
+What does JVM stand for?|Java Very Machine|Java Virtual Machine|Joint Virtual Module|Java Verified Model|B|E
+Which package is imported by default?|java.io|java.util|java.lang|java.awt|C|E
+What is the size of int in Java?|2 bytes|4 bytes|8 bytes|Depends on OS|B|E
+Which method starts a Java program?|run()|main()|start()|execute()|B|E
+Which exception occurs when array index is invalid?|NullPointerException|IOException|ArrayIndexOutOfBoundsException|ClassCastException|C|E
+Which loop runs at least once?|while|for|do-while|enhanced for|C|E
+Which keyword is used to create an object?|class|new|make|create|B|E
+Which keyword refers to the current object?|self|current|this|object|C|E
+Which type is not primitive?|int|boolean|String|char|C|E
+Which method is called automatically during object creation?|start()|init()|constructor|main()|C|E
+Which keyword is used for exception handling?|try|except|check|throwex|A|E
+Which class is the parent of all Java classes?|Object|Base|Root|Parent|A|E
+Which file extension is for bytecode?|.java|.class|.jar|.byte|B|E
+Which operator is used for concatenation?|+|&|concat|.|A|E
+
+Which keyword prevents inheritance?|final|static|super|private|A|M
+Which collection stores unique values?|ArrayList|HashMap|HashSet|Vector|C|M
+Which operator compares object references?|==|equals|compareTo|same|A|M
+Which collection is synchronized?|ArrayList|LinkedList|Vector|HashSet|C|M
+Which of these is NOT a Java feature?|Object-Oriented|Platform-Independent|Low-level memory access|Secure|C|M
+Which stream is used for file reading?|FileReader|Scanner|BufferedInput|FilePrinter|A|M
+Which keyword is used to inherit multiple interfaces?|extend|implements|use|multi|B|M
+Which interface is used for sorting?|Runnable|Comparable|AutoCloseable|Iterable|B|M
+Java uses which memory model?|Stack + Heap|Only Stack|Only Heap|Registers|A|M
+Which exception is unchecked?|IOException|SQLException|ArithmeticException|ClassNotFoundException|C|M
+Which access modifier gives package-level access?|public|default|protected|private|B|M
+Which keyword is used to handle multiple exceptions?|multi|combine|catch()|catch blocks|D|M
+What is JDK used for?|Running Java|Compiling + Running|Only compiling|Debugging|B|M
+Which class is used for dynamic arrays?|Vector|ArrayList|LinkedList|HashSet|B|M
+Which data structure uses key-value pairs?|List|Set|Map|Queue|C|M
+Which data type has the highest precision?|float|double|int|byte|B|M
+
+Which component is NOT part of JVM?|Class Loader|Interpreter|Compiler|Garbage Collector|C|H
+Which method ends a thread immediately?|stop()|kill()|terminate()|destroy()|A|H
+Which keyword is used to stop a loop from inside nested blocks?|exit|stop|break|quit|C|H
+Which Java feature supports runtime polymorphism?|Overloading|Overriding|Encapsulation|Abstraction|B|H
+Which collection is thread-safe by default?|ArrayList|HashSet|Vector|LinkedList|C|H
+Which keyword forces a method to be overridden?|final|static|abstract|private|C|H
+Which JVM memory area stores class metadata?|Heap|Stack|Method Area|PC Register|C|H
+Which exception is thrown when casting fails?|NullPointerException|ClassCastException|IOException|IndexOutOfBoundsException|B|H
+Which interface allows lambda expressions?|Serializable|Runnable|FunctionalInterface|Cloneable|C|H
+Which keyword ensures visibility across threads?|static|volatile|final|synchronized|B|H
+Which garbage collector runs automatically?|G1|ZGC|JVM GC|None of these|C|H
+Which statement is used to create an immutable object?|new|final|const|static|B|H
+Which Java feature allows multiple inheritance?|Classes|Abstract classes|Interfaces|Packages|C|H
+Which keyword prevents method overriding?|final|static|private|abstract|A|H
+Which stream supports object serialization?|FileStream|ObjectInputStream|DataStream|BufferedStream|B|H
+Which exception indicates deadlock?|DeadlockException|IllegalMonitorStateException|RuntimeException|None|B|H

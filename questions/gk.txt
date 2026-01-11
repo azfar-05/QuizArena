@@ -1,0 +1,50 @@
+Capital of Japan?|Seoul|Tokyo|Beijing|Kyoto|B|E
+Fastest land animal?|Cheetah|Leopard|Tiger|Horse|A|E
+Smallest continent?|Europe|Australia|Antarctica|South America|B|E
+Who painted Mona Lisa?|Pablo Picasso|Leonardo da Vinci|Van Gogh|Michelangelo|B|E
+Currency of UK?|Dollar|Yen|Pound Sterling|Euro|C|E
+Tallest mountain in the world?|K2|Kangchenjunga|Mount Everest|Nanda Devi|C|E
+Which planet is known as Red Planet?|Venus|Mars|Jupiter|Mercury|B|E
+Largest ocean?|Indian|Pacific|Atlantic|Arctic|B|E
+Who discovered gravity?|Einstein|Newton|Galileo|Kepler|B|E
+Which country invented pizza?|France|USA|Italy|Spain|C|E
+Which gas do plants absorb for photosynthesis?|Nitrogen|Oxygen|Carbon Dioxide|Hydrogen|C|E
+Human body’s largest organ?|Heart|Skin|Liver|Lungs|B|E
+Which metal is liquid at room temperature?|Gold|Mercury|Aluminum|Lead|B|E
+What is H2O commonly known as?|Salt|Water|Hydrogen|Oxygen|B|E
+Which festival is known as the Festival of Lights?|Holi|Christmas|Diwali|Eid|C|E
+What is the capital of Egypt?|Cairo|Alexandria|Giza|Luxor|A|E
+
+Which is the longest river in the world?|Amazon|Nile|Yangtze|Mississippi|B|M
+Which continent has the most countries?|Asia|Africa|Europe|South America|B|M
+Which language has the most native speakers?|English|Mandarin Chinese|Hindi|Spanish|B|M
+Where is the Great Barrier Reef located?|USA|Australia|Brazil|India|B|M
+Which country has the highest population?|India|USA|China|Russia|C|M
+Which is the smallest bird?|Hummingbird|Sparrow|Robin|Owl|A|M
+Who discovered Penicillin?|Newton|Darwin|Alexander Fleming|Marie Curie|C|M
+Which country hosted the 2016 Olympics?|China|Brazil|Japan|UK|B|M
+Who is known as the Father of Computers?|Alan Turing|Charles Babbage|Edison|Maxwell|B|M
+Which continent is the driest?|Australia|Africa|Antarctica|Asia|C|M
+Where is Machu Picchu located?|China|Peru|Mexico|Italy|B|M
+Which animal lays the largest eggs?|Hen|Turtle|Ostrich|Penguin|C|M
+Which organ purifies blood in humans?|Liver|Heart|Kidney|Lungs|C|M
+Which part of the plant conducts photosynthesis?|Root|Stem|Leaf|Flower|C|M
+Which language is written from right to left?|English|Arabic|Hindi|French|B|M
+Which year did World War II end?|1942|1945|1950|1939|B|M
+
+Which planet has the most moons?|Mars|Earth|Jupiter|Saturn|D|H
+Which is the deepest point on Earth?|Tonga Trench|Puerto Rico Trench|Mariana Trench|Java Trench|C|H
+What is the hardest natural substance?|Iron|Diamond|Granite|Quartz|B|H
+Which country has the longest coastline?|USA|Australia|Canada|Russia|C|H
+Which element has the atomic number 1?|Oxygen|Hydrogen|Helium|Carbon|B|H
+Which blood type is known as universal donor?|A|B|AB|O|D|H
+Which planet rotates on its side?|Mars|Venus|Uranus|Neptune|C|H
+Which ocean is the deepest?|Indian|Atlantic|Arctic|Pacific|D|H
+Which country was formerly known as Persia?|Iran|Iraq|Turkey|Greece|A|H
+Which gas is most abundant in Earth’s atmosphere?|Oxygen|Carbon dioxide|Nitrogen|Helium|C|H
+Which scientist proposed the theory of relativity?|Newton|Einstein|Tesla|Bohr|B|H
+What is the capital of Canada?|Toronto|Vancouver|Ottawa|Montreal|C|H
+Which desert is the largest hot desert?|Gobi|Sahara|Thar|Kalahari|B|H
+Which metal has the highest electrical conductivity?|Iron|Copper|Silver|Gold|C|H
+Which country first reached Mars with a rover?|USA|Russia|China|India|A|H
+Where is Mount Fuji located?|Korea|Japan|China|Nepal|B|H
